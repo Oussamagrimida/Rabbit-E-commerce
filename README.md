@@ -90,6 +90,12 @@ npm run dev
 - Admin: users, products, orders, subscribers
 - Newsletter subscription
 
+## Seed Data and Images
+
+- The project includes a **seeder** with sample products.
+- Seeded product images use external API URLs by default.
+- You can upload and manage your own images via **Cloudinary** using the admin product editor.
+
 ## Security Notes
 
 - Never commit `.env` files.
