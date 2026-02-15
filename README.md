@@ -101,3 +101,32 @@ npm run dev
 - Never commit `.env` files.
 - Protect admin routes with JWT and `role === 'admin'`.
 - Limit CORS to trusted domains in production.
+
+## Screenshots
+
+### Home Page (1)
+![Home Page 1](screenshots/homepage1.png)
+
+### Home Page (2)
+![Home Page 2](screenshots/homepage2.png)
+
+### Home Page (3)
+![Home Page 3](screenshots/homepage3.png)
+
+### Login Page
+![Login Page](screenshots/loginpage.png)
+
+### Shop Page
+![Shop Page](screenshots/shoppage.png)
+
+### Item Page
+![Item Page](screenshots/item%20page.png)
+
+### Admin Dashboard (1)
+![Admin Dashboard 1](screenshots/admindashboard1.png)
+
+### Admin Dashboard (2)
+![Admin Dashboard 2](screenshots/admindashboard2.png)
+
+### Admin Dashboard (3)
+![Admin Dashboard 3](screenshots/admindashboard3.png)
